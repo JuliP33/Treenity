@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.pyo
+
+# Build
+build/
+dist/
+*.spec
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+*.fasta
+*.fa
+*.treefile
+*.ckp.gz
+*.log
+*.tmp
+*.temp
+
+# Output directories
+output/
+results/
+data/
+
+# Tools (not included in repo)
+tools/
+*.exe
+*.jar
+*.msi
+*.dmg
+
+# Installer
+installer/
+*.iso
